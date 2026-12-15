@@ -5,3 +5,4 @@
 Unityの学習も兼ねて、YouTubeの解説動画や技術記事などから得た知識を組み合わせ、自分で調べ、実際に手を動かしながら開発しています。
 
 参考にした内容をそのまま使うのではなく、仕組みを理解したうえで自分のゲームに取り入れ、試行錯誤を重ねながら形にしています。
+<img width="427" height="238" alt="image" src="https://github.com/user-attachments/assets/8fb214c5-e71c-40bc-b8bb-b22c91674350" />
